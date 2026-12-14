@@ -1,0 +1,12 @@
+[submodule "core"]
+	path = core
+	url = https://github.com/TonkaGo/TonkaGoCore.git
+[submodule "studio"]
+	path = studio
+	url = https://github.com/TonkaGo/TonkaGoStudio.git
+[submodule "skeleton"]
+	path = skeleton
+	url = https://github.com/TonkaGo/skeleton.git
+[submodule "bricks"]
+	path = bricks
+	url = https://github.com/TonkaGo/TonkaGoBricks.git
